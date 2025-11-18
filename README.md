@@ -13,6 +13,9 @@ dotnet build
 &
 dotnet run
 
+*/ After the result for both ef and sql proc, I would have preferred going with SQL Proc when dataset is singificantly greater more than 10k records, Ef would have extremely slow down
+in larger dataset. For smaller dataset ef can be applied.
+
 
 FOR TASK 2:
 
