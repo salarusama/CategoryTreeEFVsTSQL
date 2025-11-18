@@ -167,3 +167,4 @@ D:\Projects\source\repo\4LvlCatTSQLvsEF\bin\Debug\net9.0\runtimes\win\lib\net6.0
 D:\Projects\source\repo\4LvlCatTSQLvsEF\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 D:\Projects\source\repo\4LvlCatTSQLvsEF\obj\Debug\net9.0\4LvlCatTSQLvsEF.csproj.AssemblyReference.cache
 D:\Projects\source\repo\4LvlCatTSQLvsEF\obj\Debug\net9.0\4LvlCatT.9E5A8CDD.Up2Date
+D:\Projects\source\repo\4LvlCatTSQLvsEF\obj\Debug\net9.0\4LvlCatTSQLvsEF.sourcelink.json

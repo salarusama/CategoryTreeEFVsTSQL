@@ -20,6 +20,8 @@ using (var scope = app.Services.CreateScope())
 }
 
 
+Console.WriteLine($"TASK 1: Entity Framework (EF) VS TSQL SP");
+
 using (var scope = app.Services.CreateScope())
 {
     var services = scope.ServiceProvider;
@@ -46,8 +48,6 @@ using (var scope = app.Services.CreateScope())
         }
     }
 }
-
-
 
 using (var scope = app.Services.CreateScope())
 {
@@ -78,6 +78,12 @@ using (var scope = app.Services.CreateScope())
         }
     }
 }
+
+Console.WriteLine($"TASK 2: memory allocation free base64");
+
+var res = base64URLStringToGuidConverter.Base64UrlToGuid(base64URLStringToGuidConverter.GenerateBase64Url());
+
+Console.WriteLine($"base64URLStringToGuidConverter: {res}");
 
 
 

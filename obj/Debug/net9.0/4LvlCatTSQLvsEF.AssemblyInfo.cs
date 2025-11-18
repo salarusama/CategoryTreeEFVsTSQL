@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("4LvlCatTSQLvsEF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1f911413b53b42de6939149b49851b55e5dd304")]
 [assembly: System.Reflection.AssemblyProductAttribute("4LvlCatTSQLvsEF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("4LvlCatTSQLvsEF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
